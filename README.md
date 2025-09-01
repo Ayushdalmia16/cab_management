@@ -56,9 +56,9 @@ This is a C++ console-based Cab Booking Management System. It allows users to si
 
 ## Developer
 
-- **Name**: Your Name
-- **Email**: your.email@example.com
-- **GitHub**: [YourGitHubProfile](https://github.com/YourGitHubProfile)
+- **Name**: Ayush Dalmia
+- **Email**: ayush16dalmia@gmail.com
+- **GitHub**: https://github.com/Ayushdalmia16
 
 ## License
 
